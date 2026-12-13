@@ -7,7 +7,7 @@ Smaller hockey projects and experiments. Finished projects get their own reposit
 
 ---
 
-## 🚧 Evan Bouchard Player Profile (in progress)
+## Evan Bouchard Player Profile (in progress)
 
 How does Evan Bouchard compare with the league's elite defensemen: Makar, Quinn Hughes, Hutson, Werenski, Dahlin, Heiskanen and McAvoy? The profile uses 2023-26 regular-season percentiles from the [nhl-salary-projection](https://github.com/IanDenning/nhl-salary-projection) master sheets.
 
